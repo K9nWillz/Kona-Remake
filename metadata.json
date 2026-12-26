@@ -1,0 +1,6 @@
+{
+  "name": "Kona",
+  "description": "Crypto in. Naira out. Sell crypto straight to your bank account, or buy it with a transfer. Clear rates, verified payouts, and a receipt for every move.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

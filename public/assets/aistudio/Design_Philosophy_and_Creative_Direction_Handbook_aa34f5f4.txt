@@ -1,0 +1,585 @@
+The Design Philosophy
+& Creative Direction Handbook
+
+A retrospective record of the user's evolving design standards, creative decisions and project-specific lessons.
+
+CORE IDEA
+
+Good design is not the accumulation of attractive components. It is the result of deliberate decisions about composition, meaning, hierarchy, material, behaviour and context.
+
+Version 1.0  |  11 December 2026
+
+Prepared from available conversation history and retrieved prior-conversation context.
+
+Scope, evidence and limitations
+
+This handbook reconstructs the creative process visible in the current conversation, recent conversation summaries and retrieved prior-conversation context. It prioritises user-authored requirements, corrections and approvals, and distinguishes them from assistant proposals.
+
+The complete raw transcript of every historical conversation was not available for direct inspection. Some older discussions were represented by summaries or retrieved memory records rather than full message-by-message transcripts. This is therefore a comprehensive reconstruction of the available record, not a claim of perfect archival coverage.
+
+Direct user instructions and corrections are treated as explicit evidence.
+
+Repeated corrections across projects are treated as recurring principles.
+
+A one-project choice remains project-specific unless the user later generalised it.
+
+Assistant suggestions are not treated as approved unless the user accepted or refined them.
+
+Where an exact technical fact cannot be recovered, the handbook says so rather than inventing it.
+
+Executive summary
+
+The user's design standard is composition-led, art-directed, context-sensitive and intentionally unslopped. The target is not minimalism for its own sake. A design can be visually rich, atmospheric, expressive and memorable, but every element must earn its place.
+
+The user repeatedly rejects the default AI/SaaS landing-page formula: eyebrow labels, split heroes, fake product dashboards, floating UI, generic gradient blobs, arbitrary feature trios, generic fonts, token/coin decoration, oversized copy without compositional purpose, template cards and pointless animation.
+
+The alternative is a designed world or visual system: meaningful imagery, a distinctive composition, deliberate whitespace, clear hierarchy, carefully selected typography, real product evidence, restrained brand details and a small number of purposeful interactions.
+
+Nuance matters. The user does not reject all complexity, darkness, motion, 3D, glass, carousels or gradients in every context. These are rejected when arbitrary, generic, dishonest, noisy or disconnected from the project's purpose. A radial mask, aurora, parallax, grain, carousel or cinematic painting can work when it has a specific role and is executed with restraint.
+
+1. The creative evolution
+
+1.1 Priven identity: meaning before decoration
+
+In the October 2026 Priven discussions, the work began with the studio's identity and ecosystem. Priven was positioned as the home for VEN Wallet and PFL 27, with a broader technology and internet-services offering. The user wanted a premium, minimal and sophisticated identity, but not an anonymous generic tech mark.
+
+The logo direction was an abstract, meaningful mark that preserved or evolved recognition from the existing OG PS identity. The user requested a lime accent, removal of a specific unwanted cutout, no text in the symbol, centring and a slightly thinner construction. This established an early pattern: preserve useful identity equity, then refine execution rather than replace everything for novelty.
+
+The user rejected a token-heavy, overdesigned banner. The Base reference was a lesson in discipline: a simple 1500 × 500 composition, strong typography and restrained blue elements. Borrow the clarity, not the identity. The user also wanted real Priven ecosystem work represented accurately rather than padded with invented portfolio work.
+
+1.2 Priven product hierarchy and visual honesty
+
+Priven's role as the parent studio became clearer: PFL 27 and VEN were the flagship products. The user did not want a false portfolio; the user explained that the work to showcase was primarily K9nWillz's developer projects. The Priven site needed to communicate a real ecosystem and real work, not manufacture credibility with decorative tokens or fabricated projects.
+
+Priven's green became #65A30D, with cream/light mode as the primary direction and lime retained for dark contexts. The wider Priven language evolved around 'own your digital world', with PFL 27 associated with 'own your game' and VEN with 'own your finance'. Each product still needs its own distinct purpose.
+
+1.3 VEN's first direction and later correction
+
+An earlier VEN direction explored dark editorial luxury, with a hybrid monolith and account-structure visual. A split text-left / visual-right composition had been considered at that stage. The proposed monolith brief rejected glowing cubes, coins, nodes, neon fog, glassmorphism, HUDs, fake UI and excessive gradients.
+
+This chronology matters: the split layout appeared in an earlier, project-specific exploration. Later, the user established a much firmer rule against split hero compositions, and the current VEN direction moved toward one integrated scene. The later explicit rule supersedes the earlier exploration.
+
+The user clarified that VEN should be understood as a smart account first, wallet second. Product truth matters: do not create fake wallet screens or claim capabilities that the real product does not yet have.
+
+1.4 Davin Realty and Global Landlord: composition becomes a system
+
+Davin Realty used the existing company identity as its source of truth: navy, restrained turquoise, warm off-white/white, charcoal and the existing house mark. The user rejected stock mansion imagery, generic gradients, pills, fake claims, dashboards and template layouts. The desired approach was editorial typography, whitespace and integrated cadastral or land-related artwork.
+
+A later direction used a full circular carousel with angled, centred text inside it. The selected card's image would become a low-opacity hero background. The user summarised the ingredients as: 'Whitespace, one interactive hero element, background maxxing, modern components.'
+
+When the project became Global Landlord, context changed the solution. It sells land and has limited media. The user said it was a blog, not a fantasy catalogue of premium nonexistent properties. Founder prominence was not required; the objective was broad. The user wanted campaign/flyer/bio-style copy, not generic SaaS language; less oversized text; bottom-centred content; a full-width blog; and removal of an unwanted dark-blue mode.
+
+The user asked to explore a radial mask, restrained aurora, parallax, grain and shaders. This shows atmospheric effects are welcome when they create a coherent environment. The user also rejected a white or gold border inside the glass button treatment, while allowing strategic red as an accent. These are contextual choices, not universal requirements.
+
+1.5 Portfolio and gallery: from page to world
+
+In December, the user explicitly said the portfolio should feel like 'a world', not a SaaS landing page, and asked for ideas rather than images. The gallery was to carry the heavy visual work. Spatial/asymmetric composition, projects as destinations, a circular or orbital gallery, hybrid 3D and organic motion were explored.
+
+The user later corrected an overly decorative hero: keep the avatar, remove the sculpture and add more art to the background. Spectacle must be meaningful. A large object is not automatically strong art direction; if it competes with the subject or exists only to look impressive, remove it.
+
+For the gallery, desktop spatial movement and mobile swipeable/coverflow-like behaviour were explored. These remained explorations, not confirmed final implementation decisions.
+
+1.6 Glamslay: rejection of the split layout
+
+The Glamslay iterations are a clear example of the user's critique. An initial design placed a woman beside text. The user rejected the woman and asked for project-suitable custom imagery, then rejected the conventional left-text/right-image arrangement.
+
+The user proposed a centred hero on white, with cream splashes behind transparent-background images. Imagery should show ideal users enjoying the products in action, but not in an obvious or overly literal way. The font should be custom and distinctive, not a blunt bold sans or conventional serif. Copy should be reduced.
+
+The user then refined the image relationship: imagery should not sit beside the text. It should overlay the white background and function as atmosphere. The user approved that direction. This demonstrates the distinction between a split composition and a unified canvas: imagery can be present without becoming a separate column.
+
+1.7 Current VEN hero: metaphor, not device advertisement
+
+The current VEN artwork evolved from a Renaissance-inspired scene: a hand presenting an antique brass key, dark green velvet, classical architecture, warm light and a journal. The phone was initially removed because it made the concept too literal and turned the painting into a wallet advertisement. The key already carried the ownership/access metaphor.
+
+The user later clarified that the task was to refine the background image while preserving the existing website UI. The assistant had misunderstood and removed UI; the user corrected it: 'Add the UI man I meant don't change it.' The requested edits were specific: darken the housing and window, and replace the globe with a journal. A later point comment requested that a particular upper-right area be darkened further.
+
+This is a critical production lesson: when the user asks for an image edit, preserve all unmentioned elements. The instruction was a surgical edit to the background art, not a redesign of text, buttons or UI.
+
+The current hero's headline lettering is generated inside the raster image, not a confirmed embedded font. Its exact typeface cannot be identified from the image. Its visual character is thin, elegant, contemporary, open and editorial. The user wants a similar real font because the generated typography fits the composition. Geist ExtraLight was labelled in the separate Teampot reference board, but that does not prove the VEN hero was rendered in Geist. Suisse Int'l Light, GT America Light and Geist Light were discussed as candidates.
+
+1.8 CERB: project-specific identity
+
+CERB was framed as a Solana memecoin launchpad and trust infrastructure project, with 'THREE HEADS. ZERO RUGS.' and pillars SCORE, BOND and SCOUTS, plus the VAMP mechanism. Its visual brief was dark and cinematic: #0B0B0D, #F5F2EE and Signal Crimson #E5484D. The mark was to be an abstract three-force emblem with subtle C negative space, not a literal Cerberus illustration.
+
+This demonstrates that the philosophy is not 'always green', 'always light' or 'always minimal'. A project can require a dark cinematic palette and a sharper red signal. What remains consistent is meaningful symbolism and avoidance of obvious stock crypto imagery.
+
+1.9 Prediction-market exploration: credibility
+
+In the prediction-market project, the user rejected an arbitrary green accent and a simple split hero, and asked for a name unrelated to the original idea. The user expressed strong scepticism about mining projects on X. After examining a mining concept, the user concluded that fee extraction made it a scam. The broader lesson is not to disguise weak or misleading product mechanics with polished visuals. Credibility must come from the product model and honest communication.
+
+1.10 Typography clarification
+
+The user distinguished the Teampot identity board from the actual generated VEN hero. The question was not what font Teampot uses, but what font and typography appeared in the generated VEN hero. The correct answer is that image generation produced rasterised lettering, so no exact font metadata exists. The useful output is a visual specification and real-font matching exercise, not a fabricated font identification.
+
+2. The design philosophy
+
+Layout and composition
+
+Principle: Design the whole canvas as one composition; do not default to a text column and an image column.
+
+Wanted: centred, bottom-centred, asymmetric, circular, spatial, layered or otherwise customised layouts when the project benefits. Disliked: split text/image heroes, predictable two-column templates and repeated card grids without a reason.
+
+Implementation: An integrated composition lets imagery, type, negative space and brand geometry form one scene. Sketch the full viewport first; define focal point, text zone, image mass, negative space and responsive crop.
+
+Spacing and hierarchy
+
+Principle: Whitespace is active design material, not unused space.
+
+Wanted: deliberate spacing, clear rhythm, readable hierarchy, compact copy, alignment and breathing room. Disliked: cramped layouts, arbitrary gaps, giant type used to manufacture impact, oversized images and competing focal points.
+
+Implementation: Whitespace clarifies relationships, but accidental dead zones are defects. Use a spacing scale, alignment anchors and controlled text widths; inspect actual viewport edges and crops.
+
+Typography
+
+Principle: Typography is part of the identity and composition, not a default CSS setting.
+
+Wanted: distinctive typefaces, restrained weights, editorial display typography, natural proportions and purposeful tracking/line-height. Disliked in relevant work: Inter, Space Grotesk, generic AI fonts, blunt bold sans or conventional serif for Glamslay, and italics in current VEN rules.
+
+Implementation: A typeface changes the emotional register. Test real headlines, body copy, nav, buttons and numerals in candidate families. Do not guess a font from generated raster text. Verify licensing, axes, language coverage and OpenType features.
+
+Colour and contrast
+
+Principle: Colour must come from brand logic and project context, not a category stereotype.
+
+Wanted: coherent palettes, strong neutrals, meaningful accents and accessible contrast. Disliked: arbitrary green, lime-plus-purple crypto palettes, random dark-blue modes, radioactive neon and gradients used as substitute art direction.
+
+Implementation: Define semantic roles: background, surface, text, muted text, border, accent and states. Test contrast over actual imagery. Do not transfer one project's palette to another.
+
+Imagery and storytelling
+
+Principle: Imagery should tell the project's story and help define the composition.
+
+Wanted: meaningful background imagery, real project assets, custom artwork, atmospheric texture, visual metaphors and integrated cutouts when suitable. Disliked: fake wallet screens, floating dashboards, garbled generated text, generic sci-fi, floating coins/tokens, stock mansions and unrelated people.
+
+Implementation: Every image needs a narrative role. Use real product UI when proof is needed. Keep generated text/logos/UI out of artwork unless requested. For edits, change only the specified elements.
+
+Navigation and information architecture
+
+Principle: Navigation should be simple, legible and proportionate to the site's actual content.
+
+Wanted: compact navigation, clear labels, sensible hierarchy and visible primary action when conversion matters. Disliked: cluttered menus, unnecessary dropdowns and invented sections.
+
+Implementation: Map real user tasks and content first. Avoid links to empty or fabricated pages. Preserve information priority on mobile.
+
+Hero and above the fold
+
+Principle: The hero is an art-directed first impression and orientation point, not a standard component recipe.
+
+Wanted: distinctive composition, meaningful visual anchor, clear proposition, controlled typography, one main action and purposeful background treatment. Disliked: eyebrow labels, split heroes, two-colour titles, fake UI, gradient blobs, three-item feature rows and competing focal points.
+
+Implementation: Establish focal point and message hierarchy first. Keep art and HTML UI separate. Test what visitors notice first, second and third, including mobile crop.
+
+Buttons and interactions
+
+Principle: Interactions should clarify action or enrich experience, not exist as decoration.
+
+Wanted: buttons with clear visual presence, subtle arrow-shift feedback, controlled motion and interactions supporting the site's idea. Disliked: outline-only buttons in current VEN rules, pointless animation and decorative hover effects.
+
+Implementation: Define default, hover, focus, pressed, disabled and loading states. Keep motion short and meaningful; respect reduced motion.
+
+Cards, containers and borders
+
+Principle: A card is justified by content grouping or interaction, not because a UI kit contains one.
+
+Wanted: premium purposeful components, restrained surfaces and brand-derived shapes. Disliked: generic card grids, decorative glass, semi-circle background cards, pointless outlines and noisy borders.
+
+Implementation: Try hierarchy, spacing and background shifts before adding containers. Add a card only when it clarifies grouping, state or action.
+
+Copy and density
+
+Principle: Every sentence should carry information, establish tone or guide action.
+
+Wanted: short purposeful copy, direct language, accurate product descriptions and project-specific tone. Disliked: generic SaaS slogans, invented proof, filler and default three-benefit hero footers.
+
+Implementation: Write from product truth and audience task. Remove repetition. Never invent metrics, features, customers or availability.
+
+Responsive and mobile
+
+Principle: Responsive design is re-composition, not desktop shrinkage.
+
+Wanted: preserve focal point, readability, action and interaction. Mobile matters for VEN and PFL 27. Disliked: oversized images, awkward right gaps, lost subjects and layouts that simply collapse.
+
+Implementation: Define mobile-specific crops, type scales, spacing and interactions. Test touch targets and navigation. Do not force a desktop spatial model onto mobile.
+
+Brand consistency
+
+Principle: A brand is a coherent system of choices, not a logo pasted onto unrelated assets.
+
+Wanted: meaningful symbol, disciplined palette, consistent typography, repeatable image treatment and brand-derived components. Disliked: arbitrary marks, literal stock symbols and unrelated visual styles.
+
+Implementation: Record logo clear space, colour roles, typography, image art direction, icon style, motion rules and misuse examples. Consistency is shared logic, not repetition of the same component.
+
+3. Rejection catalogue
+
+The catalogue separates recurring rules from contextual rejections. Context is essential: not every rejection is a universal ban.
+
+4. The user's design language
+
+Simplicity and visual richness
+
+The preferred work is not bare. It can contain a cinematic painting, layered background, circular carousel, parallax, grain or spatial gallery. Simplicity means the composition has clear logic and limited competing priorities. Richness is welcome when authored and meaningful.
+
+Minimalism and personality
+
+The user rejects generic minimalism as readily as generic maximalism. A blank white page with stock sans-serif and a few cards is not automatically sophisticated. Personality comes from typography, imagery, shape, texture, composition and the product's story.
+
+Whitespace and information density
+
+Whitespace creates rhythm and focus, not an excuse for missing content or poor layout. Copy should be concise, but the page must still answer visitors' real questions. Density depends on whether the site is a blog, product, studio, campaign or portfolio.
+
+Functionality and aesthetics
+
+The user expects both. A strong hero must explain the product and provide a clear action. A carousel must be usable. A product visual must be truthful. A background must not make text unreadable.
+
+Conventions and originality
+
+The user is not against familiar patterns merely because they are familiar; they reject using them by default. A conventional button may be correct. A carousel can work when it is the central interaction and has a distinctive form. A component library may supply engineering foundations, but the final composition must feel designed for the project.
+
+Restraint and impact
+
+Impact should come from the strength of the idea, not the number of effects. One carefully chosen visual anchor can outperform glowing objects. A thin headline can feel more confident than bold display type. A dark scene can feel premium without neon, gradients or fake overlays.
+
+5. Project-specific design records
+
+6. How the user evaluates design
+
+Recurring critique pattern
+
+Identify the generic convention: spot when a design resembles a standard AI/SaaS template or familiar crypto landing page.
+
+Ask what each element contributes: if a sculpture, card, label, gradient, image or animation has no meaningful role, challenge it.
+
+Check the whole composition: notice when imagery sits beside text instead of belonging to the same scene, when whitespace is unbalanced, or when objects compete.
+
+Check authenticity: reject fake UI, invented numbers, fake property claims and misleading product imagery.
+
+Refine through precise corrections: remove a logo cutout, centre and thin a mark, scale images to recover whitespace, remove a sculpture, replace a globe with a journal, darken a specific area, or preserve UI during an image edit.
+
+Lock direction before implementation: agree the visual direction and rationale before generating prompts or building.
+
+What feels generic
+
+A design feels generic when it can be transferred to another company by changing only the logo, headline and accent colour. It also feels generic when visual ingredients are selected because they are fashionable rather than because they express the product.
+
+What feels intentional
+
+A design feels intentional when layout, typography, imagery, colour, spacing, interaction and copy reinforce the same idea. The user expects detail at the level of proportion, crop, weight, alignment, contrast, priority and small image artefacts.
+
+Expected collaboration level
+
+The user is comfortable with design systems, frontend implementation and component libraries. They expect a clear point of view, concrete alternatives, reasons behind decisions, and an honest distinction between confirmed fact and visual hypothesis.
+
+7. Practical design standard
+
+7.1 Non-negotiables
+
+Do not begin with a template. Begin with product, audience, content, constraints and central visual idea.
+
+Do not use a split text/image hero under the current general design rules.
+
+Do not add eyebrow labels, two-colour hero titles, fake gradient blobs or three-item hero feature rows to VEN/current work.
+
+Do not invent product UI, metrics, claims, customer logos, inventory or capabilities.
+
+Do not use fake icons or arbitrary decorative objects.
+
+Do not choose fonts by popularity. Test actual headline and interface in candidate families.
+
+Do not use italics in the current VEN identity system.
+
+Do not make a primary action an outline-only button.
+
+Do not fill whitespace because it is empty; equally, do not leave accidental dead zones.
+
+Do not change unmentioned parts of an image during a targeted edit.
+
+Do not copy a reference identity. Extract its design principle and translate it into the project's own language.
+
+Do not let a component library act as the art director. Components must support the composition.
+
+7.2 Project discovery
+
+Write down what the product actually is and what it is not.
+
+Identify the primary audience and their first important task.
+
+List available real assets and missing assets.
+
+Separate confirmed capabilities from roadmap ideas.
+
+Define the conversion goal and the content the site genuinely has.
+
+Choose visual territory from this project's identity, not the previous project's palette.
+
+Record project-specific constraints separately from shared design standards.
+
+7.3 Composition workflow
+
+Write a one-sentence creative premise.
+
+Choose the focal point and visual metaphor, if useful.
+
+Sketch the full viewport before arranging UI components.
+
+Set image mass, text zone, negative space and visual flow.
+
+Decide what visitors should notice first, second and third.
+
+Test without decorative effects. If the composition fails in silhouette or flat value, effects will not rescue it.
+
+Add only interactions that improve comprehension, navigation or delight.
+
+Create mobile-specific composition and crops rather than shrinking desktop.
+
+7.4 Typography workflow
+
+Create a specimen using actual hero headline, body copy, navigation, button labels and key numerals.
+
+Compare candidates at identical sizes, weights, tracking and line heights.
+
+Inspect letterforms and proportions, not just mood.
+
+Define a small set of weights with clear jobs.
+
+Specify desktop/mobile scale, line height, tracking and maximum text widths.
+
+Use tabular lining numerals for balances and aligned amounts where supported; reserve monospace for addresses and technical identifiers.
+
+Verify licensing for web, app, team and contractor use.
+
+7.5 Image and art-direction workflow
+
+Write the narrative role of the image before generating it.
+
+Specify composition, focal point, material, lighting, palette, atmosphere and negative space.
+
+Keep generated text, logos and UI out of artwork unless explicitly requested.
+
+Use actual product UI as a separate real layer when product proof is needed.
+
+For edits, state what changes and what must remain untouched.
+
+Review anatomy, object logic, perspective, material consistency, edges and artefacts.
+
+Check desktop and mobile crops.
+
+7.6 Components and interaction
+
+Start from the user's task, not a component catalogue.
+
+Use a card only when it groups content or provides a useful interaction surface.
+
+Give buttons clear hierarchy and complete states.
+
+Use subtle motion with functional or narrative purpose.
+
+Keep navigation compact and truthful to actual information architecture.
+
+Build reusable components from the approved visual system, not the other way around.
+
+8. Quality-control checklist
+
+☐ Can the creative premise be explained in one sentence?
+
+☐ Does the design look specific to this product rather than interchangeable?
+
+☐ Is the hero one coherent composition rather than a split template?
+
+☐ Is the focal point obvious without excessive decoration?
+
+☐ Does every visible object, shape, label and animation have a purpose?
+
+☐ Is whitespace balanced rather than accidental?
+
+☐ Does typography have a deliberate voice and correct hierarchy?
+
+☐ Are font choices verified rather than guessed from an image?
+
+☐ Are colours derived from the brand and used consistently?
+
+☐ Is text readable over imagery at responsive sizes?
+
+☐ Are product visuals, claims and numbers real?
+
+☐ Are icons authentic and stylistically consistent?
+
+☐ Do buttons have visual presence and interaction states?
+
+☐ Are there unnecessary cards, borders, pills, gradients or feature trios?
+
+☐ Does navigation reflect actual content and user tasks?
+
+☐ Does mobile feel intentionally composed?
+
+☐ Does motion respect user control and reduced-motion preferences?
+
+☐ Have project-specific constraints been kept separate from general rules?
+
+☐ Does the page still work when decorative effects are removed?
+
+☐ Would the user recognise the work as art-directed rather than assembled?
+
+9. Does this element earn its place?
+
+10. Handoff instructions
+
+Before proposing a design
+
+Summarise product, audience, conversion goal, real assets and constraints.
+
+State the creative premise and why it fits.
+
+Show composition logic before listing components.
+
+Separate confirmed user decisions from proposed explorations.
+
+When presenting alternatives
+
+Make alternatives materially different in composition or art direction, not merely colour.
+
+Explain each trade-off.
+
+Do not present a previously rejected pattern as a fresh option.
+
+Do not generate images when the user asked for ideas, analysis or a plan.
+
+When implementing
+
+Use real content and product assets.
+
+Keep text, buttons and navigation as real interface elements when artwork is a background.
+
+Preserve approved details across iterations.
+
+Use exact requested edits; do not silently redesign adjacent elements.
+
+Test responsive layouts and real interaction states.
+
+When reviewing
+
+Critique the composition, not just isolated components.
+
+Identify what is unnecessary and what is missing.
+
+Be specific about proportion, crop, alignment, hierarchy, contrast and behaviour.
+
+Do not defend a weak design because it is technically modern or uses popular components.
+
+11. Open decisions and unresolved items
+
+These points are intentionally left open because the available record does not show final user approval:
+
+VEN's final production typeface. The current hero has generated rasterised lettering; Suisse Int'l Light, GT America Light and Geist Light are candidates, not confirmed selections.
+
+VEN's final wordmark and symbol system.
+
+The final complete VEN colour specification beyond the working palette.
+
+The final responsive behaviour and crop of the current VEN painting.
+
+The final gallery interaction model for the K9nWillz portfolio.
+
+The final typography and component systems for Global Landlord and Glamslay.
+
+The final implementation details of the CERB identity.
+
+The handbook records the design logic and approved direction without pretending every downstream decision has already been made.
+
+12. Closing principle
+
+The user's standard is not simply 'make it minimal', 'make it premium' or 'make it modern'. Those phrases are too vague to guide execution.
+
+Make deliberate decisions. Build a coherent visual world from the real product and brand. Let composition, typography, imagery, spacing and interaction reinforce one another. Remove anything that exists only because a template, trend or AI generator expects it. Preserve what works. Refine what does not. Never manufacture credibility.
+
+A design is finished when the parts belong together, the user understands what matters, and nothing unnecessary is asking for attention.
+
+
+
+Rejected pattern | Scope | Reason / consequence
+
+Eyebrow labels | Explicit current VEN rule; broad caution | Avoid filler labels above headings; let hierarchy do the work.
+
+Floating fake dashboards / UI | Broad | Fabricated product evidence damages trust; use real product UI or none.
+
+Split text/image hero | Explicit current broad rule | Avoid conventional column-based hero compositions; design one integrated canvas.
+
+Two-colour hero title | Explicit current broad rule | Do not highlight words with arbitrary colour changes.
+
+Fake gradient blobs | Explicit current broad rule | Atmosphere must come from purposeful imagery, texture, light or composition.
+
+Three-item hero footer / feature trio | Explicit current broad rule | Avoid formulaic benefits added just to fill the hero.
+
+Inter / Space Grotesk / generic AI fonts | Priven/VEN context | User wants a more distinctive typographic voice; do not overstate as universal ban.
+
+Italic fonts | Explicit current VEN rules | Keep current brand typography upright and disciplined.
+
+Outline-only buttons | Explicit current VEN rules | Primary actions need visual presence.
+
+Fake icons | Explicit current VEN rules | Use a coherent real icon system or omit decoration.
+
+Floating coins, tokens, nodes, neon fog | VEN / crypto contexts | Stock crypto signals do not tell a meaningful product story.
+
+Glassmorphism / excess gradients/reflections | Earlier VEN monolith brief | Avoid generic futuristic styling; not a universal ban on all glass/gradients.
+
+Stock mansion / fake property claims | Davin Realty | Do not imply inventory or quality the business cannot substantiate.
+
+Generic SaaS copy/layout | Multiple projects | Reflect the real business rather than a template category.
+
+Unnecessary sculpture / generic 3D object | Portfolio hero exploration | Decorative object should not compete with subject or replace art direction.
+
+Side-by-side imagery | Glamslay | Integrate imagery into the background instead of a separate image column.
+
+Phone in VEN painting | Current VEN artwork | Too literal; turns metaphorical painting into wallet advertisement.
+
+Globe in VEN painting | Current VEN artwork revision | User asked to replace it with a journal.
+
+Dark-blue mode | Global Landlord | That specific blue dark mode did not fit the selected direction.
+
+Unwanted right-side whitespace | Global Landlord blog | Whitespace is intentional only when balanced; accidental empty zones are defects.
+
+Images filling wide spaces | Glamslay iteration | Scale images down when needed to preserve negative space.
+
+
+
+
+
+Project | Established direction / constraints | Do not generalise
+
+Priven Studios | Premium, minimal, sophisticated identity; meaningful abstract PS evolution; #65A30D; cream/light-first with lime in dark contexts; home for VEN and PFL 27; truthful showcase. | Priven green/cream are not mandatory for every client.
+
+VEN Wallet | Smart account first; dark editorial luxury explored, then classical ownership artwork; key, hand, velvet, architecture, journal; restrained green/brass/ivory; no split hero under current rules. | Renaissance painting and dark palette are VEN-specific.
+
+PFL 27 | 2D football game for now; mobile-first; homepage community-oriented; eFootball-like reference; 3D is future possibility, not current product truth. | Do not show 3D gameplay as if it exists.
+
+Davin Realty | Existing navy/turquoise/off-white identity and house mark; editorial property/land direction; no stock mansion, fake claims or generic dashboard. | House mark and real-estate palette belong to this business.
+
+Global Landlord | Land inventory and blog; limited media; founder not prominent; campaign/flyer copy; bottom-centred text; full-width blog; radial mask/aurora/parallax/grain explored; remove bad dark-blue mode. | Blog layout and strategic red accent are context-specific.
+
+Glamslay | Centred white hero; cream splashes; transparent-background imagery integrated as overlay/background; subtle ideal-user imagery; custom distinctive font; concise copy. | White/cream product imagery is project-specific.
+
+CERB | Solana launchpad/trust infrastructure; dark cinematic #0B0B0D, #F5F2EE, #E5484D; abstract three-force mark with subtle C negative space; SCORE/BOND/SCOUTS and VAMP. | Crimson palette and three-force symbol are CERB-specific.
+
+K9nWillz portfolio | Creative world, not SaaS landing page; avatar-led; immersive gallery; projects as destinations; circular/spatial gallery explored; remove generic sculpture and add art to background. | Spatial 3D is not required for every project.
+
+Prediction-market exploration | Reject arbitrary green and simple split hero; scepticism toward mining narratives and fee-extraction presented as value. | Scam assessment was specific to examined mechanics.
+
+
+
+
+
+Test | Keep it when… | Remove or redesign when…
+
+Meaning | It expresses the product, brand or story. | It is merely fashionable or decorative.
+
+Hierarchy | It guides attention or clarifies importance. | It competes with the focal point.
+
+Function | It helps users understand, decide or act. | It adds interaction without useful outcome.
+
+Authenticity | It represents a real capability or asset. | It fabricates product credibility.
+
+Composition | It improves balance, rhythm or depth. | It fills space without improving the whole.
+
+Distinctiveness | It makes the identity more recognisable. | It could be copied into any unrelated site.
+
+Responsive value | It survives or adapts to mobile. | It breaks the crop or hierarchy.
+

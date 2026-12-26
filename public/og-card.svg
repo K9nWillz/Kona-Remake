@@ -1,0 +1,39 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="55%" stop-color="#ECF4EE"/>
+      <stop offset="100%" stop-color="#D1E8D7"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 200) rotate(130) scale(480 420)">
+      <stop stop-color="#229F63" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#229F63" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 470) rotate(30) scale(420 340)">
+      <stop stop-color="#144831" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#144831" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="markTop" x1="12" y1="28" x2="54" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#198A56"/>
+      <stop offset="100%" stop-color="#45DF8A"/>
+    </linearGradient>
+    <linearGradient id="markBot" x1="10" y1="52" x2="56" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#144831"/>
+      <stop offset="55%" stop-color="#229F63"/>
+      <stop offset="100%" stop-color="#6EEB9F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#F5F3EE"/>
+  <rect x="44" y="44" width="1112" height="542" rx="34" fill="url(#bg)" stroke="#101814" stroke-opacity="0.08"/>
+  <rect x="44" y="44" width="1112" height="542" rx="34" fill="url(#glowR)"/>
+  <rect x="44" y="44" width="1112" height="542" rx="34" fill="url(#glowL)"/>
+  <g transform="translate(506, 178)">
+    <g transform="scale(0.85)">
+      <path d="M11.5 29.5C15.5 18.2 26.8 9.2 44.8 9.5C47.8 9.55 50.6 9.85 52.8 10.3C47.5 19.6 38.4 26.3 25.5 27.9C19.8 28.6 15.1 29.1 11.5 29.5Z" fill="url(#markTop)"/>
+      <path d="M9.5 53.5C11.2 40.8 18.5 32.8 29.2 33.4C37.1 33.85 41.6 41.2 48.2 43.2C50.9 44.0 53.2 43.9 55.2 43.4C50.2 51.4 41.8 55.2 32.6 53.5C25.2 52.1 20.4 48.9 14.5 51.4C12.7 52.1 11.0 52.8 9.5 53.5Z" fill="url(#markBot)"/>
+    </g>
+    <text x="68" y="39" fill="#101814" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600" letter-spacing="4.5">KONA</text>
+  </g>
+  <text x="600" y="346" text-anchor="middle" fill="#0E1511" font-family="Georgia, serif" font-size="84" font-weight="400" letter-spacing="-2.4">Crypto in. Naira out.</text>
+  <text x="600" y="408" text-anchor="middle" fill="#3B4640" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400">Clear rates, verified payouts, and a receipt for every move.</text>
+</svg>
